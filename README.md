@@ -216,3 +216,5 @@ Website: [drimransarmad.com](https://drimransarmad.com)
 
 LinkedIn: [Dr. Imran Sarmad](https://www.linkedin.com/in/dr-imran-sarmad/)
 
+Email: [imran@drimransarmad.com](mailto:imran@drimransarmad.com)
+
